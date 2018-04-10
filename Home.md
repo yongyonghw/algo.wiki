@@ -1,3 +1,11 @@
+## day 5
+- [제일 작은 수 제거하기](https://programmers.co.kr/learn/challenge_codes/121)
+- [삼각형출력하기](https://programmers.co.kr/learn/challenge_codes/103)
+- [딕셔너리 정렬](https://programmers.co.kr/learn/challenge_codes/94)
+- [평균구하기](https://programmers.co.kr/learn/challenge_codes/127)
+- [피보나치 수](https://programmers.co.kr/learn/challenge_codes/147)
+
+
 ## day 4
 - [서울에서김서방찾기](https://programmers.co.kr/learn/challenge_codes/106)
 - [문자열 내 마음대로 정렬하기](https://programmers.co.kr/learn/challenge_codes/95)
