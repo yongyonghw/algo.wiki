@@ -1,5 +1,0 @@
-[제일 작은 수 제거하기](https://programmers.co.kr/learn/challenge_codes/121)
-[삼각형출력하기](https://programmers.co.kr/learn/challenge_codes/103)
-[딕셔너리 정렬](https://programmers.co.kr/learn/challenge_codes/94)
-[평균구하기](https://programmers.co.kr/learn/challenge_codes/127)
-[피보나치 수](https://programmers.co.kr/learn/challenge_codes/147)
